@@ -1,0 +1,7 @@
+interface:
+  display_name: "AI Director"
+  short_description: "Build AI short-film prompt packages"
+  default_prompt: "Use $ai-director to turn my script, style references, and storyboard into a complete AI short-film prompt package."
+
+policy:
+  allow_implicit_invocation: true

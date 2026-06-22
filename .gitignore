@@ -1,0 +1,56 @@
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs and caches
+*.log
+.cache/
+.tmp/
+tmp/
+temp/
+
+# Python caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Node caches
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Generated media and large local assets
+outputs/
+generated/
+renders/
+exports/
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.wav
+*.mp3
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.psd
+
+# Local project material
+local-projects/
+private/
+secrets/
+.env
+.env.*
+
+# Keep example asset README files
+!examples/**/assets/README.md
